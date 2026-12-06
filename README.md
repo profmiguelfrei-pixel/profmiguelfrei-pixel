@@ -5,7 +5,11 @@
 Mathematics | Scientific Computing | Artificial Intelligence
 </h3>
 
----
+<p align="center">
+  <img src="./game_of_life_2d/game_of_life_2d.gif"
+       width="800"
+       alt="Conway's Game of Life">
+</p>
 
 ## About Me
 

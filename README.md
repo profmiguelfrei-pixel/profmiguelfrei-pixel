@@ -6,9 +6,12 @@ Mathematics | Scientific Computing | Artificial Intelligence
 </h3>
 
 <p align="center">
-  <img src="./game_of_life_2d/game_of_life_2d.gif"
-       width="800"
-       alt="Conway's Game of Life">
+  <img src="./wolfram_regra_030_t97_20261205_182716.png"
+       alt="Wolfram Cellular Automaton — Rule 30"
+       width="80%">
+</p>
+<p align="center">
+  <em>Elementary Cellular Automaton — Wolfram Rule 30</em>
 </p>
 
 ## About Me

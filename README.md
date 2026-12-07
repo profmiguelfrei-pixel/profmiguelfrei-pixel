@@ -6,7 +6,7 @@ Mathematics | Scientific Computing | Artificial Intelligence
 </h3>
 
 <p align="center">
-  <img src="./wolfram_regra_030_t97_20261205_182716.png"
+  <img src="./cellular-automata-simulator/wolfram-cellular-automata-laboratory/wolfram_regra_030_t97_20261205_182716.png"
        alt="Wolfram Cellular Automaton — Rule 30"
        width="80%">
 </p>
